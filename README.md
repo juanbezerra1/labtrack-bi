@@ -56,8 +56,9 @@ py -m labtrack_bi check           # every generated file is there and up to date
 py -m labtrack_bi expected        # the numbers that Power BI must show, as Markdown
 ```
 
-Then double-click `labtrack.pbip` and go on with [`docs/build-guide.md`](docs/build-guide.md): Phase A (about half an
-hour) opens the project and checks the numbers; Phase B builds the pages. On Linux and macOS write `python3` where
+Then double-click `labtrack.pbip`, in the folder that you cloned or extracted with Extract All (not inside the zip:
+Power BI needs the two folders that sit next to it), and go on with [`docs/build-guide.md`](docs/build-guide.md): Phase A
+(about half an hour) opens the project and checks the numbers; Phase B builds the pages. On Linux and macOS write `python3` where
 this README writes `py`: they cannot open the project, but they can run every check.
 
 ## What the report will show

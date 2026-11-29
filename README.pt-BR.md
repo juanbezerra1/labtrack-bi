@@ -57,8 +57,9 @@ py -m labtrack_bi check           # todo arquivo gerado existe e está atualizad
 py -m labtrack_bi expected        # os números que o Power BI deve mostrar, em Markdown
 ```
 
-Depois dê um duplo clique em `labtrack.pbip` e siga com [`docs/build-guide.pt-BR.md`](docs/build-guide.pt-BR.md): a Fase
-A (cerca de meia hora) abre o projeto e confere os números; a Fase B monta as páginas. No Linux e no macOS escreva
+Depois dê um duplo clique em `labtrack.pbip`, na pasta que você clonou ou extraiu com Extrair Tudo (não de dentro do zip:
+o Power BI precisa das duas pastas que ficam ao lado dele), e siga com [`docs/build-guide.pt-BR.md`](docs/build-guide.pt-BR.md):
+a Fase A (cerca de meia hora) abre o projeto e confere os números; a Fase B monta as páginas. No Linux e no macOS escreva
 `python3` onde este README escreve `py`: eles não abrem o projeto, mas rodam todas as conferências.
 
 ## O que o relatório vai mostrar
